@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>task2</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <form name="form1" id="form1">
+            <section>
+                <article>
+                    <label class="txtstr">Введите фамилию:</label>
+                    <input class="txtstr" type="text" id="fname">
+                    <br>
+                    <label class="txtstr">Введите дату заключения контракта:</label>
+                    <input class="txtstr" type="date" id="date">
+                    <br>
+                    <label class="txtstr">Введите срок контракта (в годах):</label>
+                    <input class="txtstr" type="number" id="term" step="1" min="1">
+                    <br>
+                    <button type="button" class="btnsc" id="rg">Зарегистрировать</button>
+                    <span id="counter" style="margin-left: 20px;">Зарегистрировано: 0/10</span>
+                </article>
+                <hr>
+                <article>
+                    <label class="txtstr">Дата окончания контракта:</label>
+                    <input class="txtstr" type="date" id="finishdate" readonly>
+                    <br>
+                    <label class="txtstr">Месяц окончания контракта:</label>
+                    <input class="txtstr" type="text" id="month" readonly>
+                    <br>
+                    <label class="txtstr">День недели окончания контракта:</label>
+                    <input class="txtstr" type="text" id="dweek" readonly>
+                    <br>
+                    <button type="button" class="btnsc" id="clc">Рассчитать</button>
+                </article>
+                <hr>
+                <article>
+                    <label class="txtstr">Введите год:</label>
+                    <input class="txtstr" type="number" id="year" step="1">
+                    <br>
+                    <label class="txtstr">Сотрудники, контракт которых истекает в выбранном году:</label>
+                    <input class="txtstr" type="text" id="fnames" readonly style="width: 300px;">
+                    <br>
+                    <button type="button" class="btnsc" id="btnempl">Найти сотрудников</button>
+                </article>
+            </section>
+        </form>
+
+        <script src="script2.js"></script>
+    </body>
+</html>

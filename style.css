@@ -1,0 +1,64 @@
+.a
+{
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    color: darkorchid;
+}
+
+.txtstr
+{
+    margin: 8px;
+    font-size: 25px;
+    color: brown;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    border-color: blueviolet;
+}
+
+.txx
+{
+    border: hidden;
+    margin: 8px;
+    
+}
+
+.btn
+{
+    margin: 8px;
+    font-size: 25px;
+    color: brown;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    border-color: blueviolet;
+    border-style:outset
+    
+}
+
+.btn:hover
+{
+    box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+}
+
+.btnsc
+{
+   
+                margin: 8px;
+                margin-left: 60px;
+                margin-top: 10px    ;
+                font-size: 20px;
+                color: brown;
+                font-family: 'Times New Roman', Times, serif;
+                font-style: italic;
+                border-color: blueviolet;
+                border-style: outset;
+                border-radius: 15px;
+                padding: 15px 30px;    
+}
+
+.btnsc:hover
+{
+    box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+}
